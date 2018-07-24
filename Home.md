@@ -12,6 +12,25 @@ This plugin could be used to facilitate annual re-certification.
 * Click on the cog at the top right of your course and choose "Course recompletion"
 * Tick the box for "Enable recompletion" and set the recompletion period. (note the seconds/minutes option is only intended for testing and the recompletion scheduled task is set to run hourly by default.) If you want to trigger recompletion faster than 1 hour you will need to run the recompletion task manually or change the frequency under admin > server > scheduled tasks.
 
+## Data reset during recompletion
+The following information is cleared from the course during recompletion:
+* All activity grades cleared (and saved to standard grade history tables.)
+* All activity completion and course completion flags removed. (with the option to archive this information)
+
+The following activities have extra support:
+1) Quiz - 
+You can choose to delete all existing quiz attempt data with the option to archive the information or,
+you can keep the existing attempts and give the student the ability to add new attempts.
+
+2) SCORM - 
+You can choose to delete all existing SCORM attempt data with the option to archive the information.
+
+3) Assignment - 
+You can choose to give the student another attempt (if the assignment is configured to allow reopening and the maximum number of attempts has not been reached.
+
+Other activities that store user data will have the activity completion data reset, but may require manual intervention as they are not yet supported fully.
+Get in touch privately if you would like to fund support for other activities with user data.
+
 
 ## Cron
 The recompletion requires cron is set up correctly on your site, however if testing the plugin it might be helpful to be aware of the following scheduled tasks.
