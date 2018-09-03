@@ -31,6 +31,8 @@ You can choose to give the student another attempt (if the assignment is configu
 Other activities that store user data will have the activity completion data reset, but may require manual intervention as they are not yet supported fully.
 Get in touch privately if you would like to fund support for other activities with user data.
 
+## Setting up an assignment to facilitate recompletion.
+Recompletion of assignment activities works best when your assignment supports multiple attempts. This allows the grade history/feedback and any submission data to be retained within the assignment. The Assignment setting "Attempts reopened" (under submission settings) should be set to "manual" to help facilitate this.
 
 ## Cron
 The recompletion requires cron is set up correctly on your site, however if testing the plugin it might be helpful to be aware of the following scheduled tasks.
